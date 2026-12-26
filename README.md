@@ -1,6 +1,6 @@
 # mend-the-meter
 
-**When an energy meter goes silent, can a repair be trusted?**
+**When an energy meter goes silent, can a repair be trusted?** [**Try the live demo**](https://mend-the-meter.streamlit.app/)
 
 Building meters lose data. A common fix is to copy the same hours from the week before, which keeps the series complete but
 cannot show that demand changed. This project hides real measurements from
@@ -15,7 +15,8 @@ network with the same inputs.
 
 ## Demo
 
-Hide a stretch, compare the repairs, then reveal the truth. It uses saved repairs, so it needs neither the dataset nor the models.
+[**Open the app**](https://mend-the-meter.streamlit.app/), hide a stretch, compare the repairs, then reveal the truth. It uses saved repairs, so it needs neither the dataset nor the models.
+To run it on your own computer:
 
 ```bash
 pip install -r app/requirements.txt
@@ -73,7 +74,8 @@ one of the four true values lies inside the 80 % range of Chronos-2. The tables 
 | Trained models | conditional normalizing flow, and a quantile network with the same inputs as a control |
 | Uncertainty | 80 % intervals before and after conformal calibration on 2021 |
 
-The analysis was fixed before the real data was opened: [ANALYSIS_PLAN.md](ANALYSIS_PLAN.md).
+The analysis was planned before the real data was opened. The data source and the way repaired values are found changed after a
+first look, but before any gap was hidden in the test years. Every change is listed in [ANALYSIS_PLAN.md](ANALYSIS_PLAN.md).
 
 ## Finding values that were already repaired
 
